@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1372494b630f086429dc468f505fd198, type: 3}
+  m_Name: Tower_Engineer_Bombard
+  m_EditorClassIdentifier: 
+  towerId: engineer_bombard
+  towerName: "\u7206\u7834\u70AE"
+  description: "\u4F4E\u9891\u7387\u8303\u56F4\u653B\u51FB\u7684\u57FA\u7840\u706B\u70AE\u3002"
+  towerPrefab: {fileID: 6336394650313005549, guid: 717bb028caa973444a765847293c8af6, type: 3}
+  lineageRoot: {fileID: 0}
+  startingLevel: 1
+  maxDirectUpgradeLevel: 2
+  placementRadius: 0.45
+  cost: 50
+  upgradeCost: 30
+  sellRefundRate: 0.7
+  damageIncreasePerLevel: 1
+  attackIntervalDecreasePerLevel: 0.05
+  minAttackInterval: 0.2
+  tags: 0200000004000000
+  evolutionPool:
+  - targetTower: {fileID: 11400000, guid: bde99a30f6cd8804f8cb1b441cd54ba4, type: 2}
+    description: "\u5F3A\u5316\u5355\u4F53\u4E0E\u7CBE\u82F1\u730E\u6740\u80FD\u529B\u3002"
+    evolutionCost: 80
+    weight: 1
+    requirements:
+    - type: 0
+      requiredTower: {fileID: 11400000, guid: 978a103c33af04544944b890391c4a3d, type: 2}
+      requiredLevel: 2
+      requiredCount: 0
+      requiredTag: 0
+  - targetTower: {fileID: 11400000, guid: cb8c8505c6667e0419e7d5951e35808a, type: 2}
+    description: "\u4E0E\u63A7\u5236\u4F53\u7CFB\u8054\u52A8\u7684\u5927\u8303\u56F4\u7206\u53D1\u70AE\u3002"
+    evolutionCost: 80
+    weight: 1
+    requirements:
+    - type: 0
+      requiredTower: {fileID: 11400000, guid: f0038e206980b9d4c81a54cadac6df33, type: 2}
+      requiredLevel: 2
+      requiredCount: 0
+      requiredTag: 0
+  - targetTower: {fileID: 11400000, guid: 6a822aae3087f2443815f4ebb08927b4, type: 2}
+    description: "\u4F9D\u8D56\u5B8C\u6574\u5DE5\u7A0B\u4F53\u7CFB\u7684\u591A\u76EE\u6807\u706B\u70AE\u3002"
+    evolutionCost: 80
+    weight: 1
+    requirements:
+    - type: 1
+      requiredTower: {fileID: 0}
+      requiredLevel: 0
+      requiredCount: 3
+      requiredTag: 0
+  - targetTower: {fileID: 11400000, guid: abe16f8c608c3c543a67a86d8b2e2614, type: 2}
+    description: "\u4F9D\u8D56\u5927\u89C4\u6A21\u673A\u68B0\u9632\u5FA1\u4F53\u7CFB\u7684\u91CD\u578B\u706B\u70AE\u3002"
+    evolutionCost: 80
+    weight: 1
+    requirements:
+    - type: 2
+      requiredTower: {fileID: 0}
+      requiredLevel: 0
+      requiredCount: 3
+      requiredTag: 4

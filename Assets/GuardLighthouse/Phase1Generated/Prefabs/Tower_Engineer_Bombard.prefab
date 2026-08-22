@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2950211125356541931
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3965068382174423810, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6336394650313005549, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      propertyPath: m_Name
+      value: Tower_Engineer_Bombard
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 4517830166025850490, guid: 717bb028caa973444a765847293c8af6, type: 3}
+    - {fileID: 9026778296636582864, guid: 717bb028caa973444a765847293c8af6, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6336394650313005549, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1677168510175180256}
+    - targetCorrespondingSourceObject: {fileID: 6336394650313005549, guid: 717bb028caa973444a765847293c8af6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4937925510158828608}
+  m_SourcePrefab: {fileID: 100100000, guid: 717bb028caa973444a765847293c8af6, type: 3}
+--- !u!1 &9159798548808576518 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6336394650313005549, guid: 717bb028caa973444a765847293c8af6, type: 3}
+  m_PrefabInstance: {fileID: 2950211125356541931}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1677168510175180256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9159798548808576518}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01f406a3535c6dd40860c1c45f5177bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  towerData: {fileID: 11400000, guid: bc8722242bc12a84da8d0e91c947b169, type: 2}
+  currentLevel: 1
+  totalInvested: 80
+--- !u!114 &4937925510158828608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9159798548808576518}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dadaf6005adfb2b43a1f468c8356058b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attackRange: 3.5
+  attackInterval: 1.2
+  damage: 5
+  projectilePrefab: {fileID: 1670086815370746113, guid: 7fc6b0b41523f2b4b85cf201e89c58e6, type: 3}

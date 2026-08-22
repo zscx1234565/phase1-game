@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6de6187987b3db24ea3c4e81e5a26b08, type: 3}
+  m_Name: Profession_Engineer
+  m_EditorClassIdentifier: 
+  professionId: engineer
+  professionName: "\u5B88\u706F\u5DE5\u7A0B\u5E08"
+  description: "\u4EE5\u673A\u68B0\u3001\u706B\u70AE\u4E0E\u5DE5\u7A0B\u88C5\u7F6E\u62B5\u5FA1\u6DF1\u6F6E\u7684\u5B88\u706F\u4EBA\u3002"
+  startingTowers:
+  - {fileID: 11400000, guid: 978a103c33af04544944b890391c4a3d, type: 2}
+  - {fileID: 11400000, guid: 534a08a2a7165d84f9425a7ded29ed00, type: 2}
+  - {fileID: 11400000, guid: f0038e206980b9d4c81a54cadac6df33, type: 2}

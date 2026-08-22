@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1d0a099c80d66745b94256adb8fb4a3, type: 3}
+  m_Name: Tower_Engineer_HiveCannon
+  m_EditorClassIdentifier: 
+  towerId: engineer_hive_cannon
+  displayName: "\u8702\u5DE2\u91CD\u70AE"
+  description: "\u901A\u8FC7\u5EFA\u9020\u4E09\u79CD\u57FA\u7840\u5854\u89E3\u9501\u7684\u5FEB\u901F\u7206\u7834\u70AE\u8FDB\u5316\u5F62\u6001"
+  stage: 1
+  lineageRoot: {fileID: 11400000, guid: bc8722242bc12a84da8d0e91c947b169, type: 2}
+  towerPrefab: {fileID: 6802474472890605174, guid: 9489a592e4fda87429f5f50361e10650, type: 3}
+  startingLevel: 3
+  maxDirectUpgradeLevel: 3
+  tags: 0100000003000000
+  buildCost: 0
+  upgradeCost: 0
+  evolutionCost: 95
+  sellRefundRate: 0.7
+  baseDamage: 5
+  baseAttackInterval: 0.66
+  damageIncreasePerLevel: 0
+  attackIntervalDecreasePerLevel: 0
+  minimumAttackInterval: 0.2
+  evolutionPool: []
+  evolutionRequirements:
+  - kind: 1
+    requiredTower: {fileID: 0}
+    requiredLevel: 1
+    requiredCount: 3
+    requiredTag: 3
+    description: "\u62E5\u6709 3 \u4E2A\u4E0D\u540C\u5854\u7CFB"

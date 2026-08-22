@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f38f68b83a0c0bf499bf5a16c8c90aad, type: 3}
+  m_Name: Profession_Engineer
+  m_EditorClassIdentifier: 
+  professionId: engineer
+  displayName: "\u5B88\u706F\u5DE5\u7A0B\u5E08"
+  description: "\u4F7F\u7528\u8FDE\u5F29\u3001\u706B\u70AE\u548C\u5DE5\u7A0B\u88C5\u7F6E\u6765\u62B5\u5FA1\u6DF1\u6F6E"
+  startingTowers:
+  - {fileID: 11400000, guid: 3b83840f6cd8c0244af56dd32e35690c, type: 2}
+  - {fileID: 11400000, guid: bc8722242bc12a84da8d0e91c947b169, type: 2}
+  - {fileID: 11400000, guid: f794e136483ff314c975ac6b5300eb25, type: 2}
+  completeTowerPool:
+  - {fileID: 11400000, guid: 3b83840f6cd8c0244af56dd32e35690c, type: 2}
+  - {fileID: 11400000, guid: bc8722242bc12a84da8d0e91c947b169, type: 2}
+  - {fileID: 11400000, guid: f794e136483ff314c975ac6b5300eb25, type: 2}
+  - {fileID: 11400000, guid: 34b8bdc797fbedf4cbf6176a9f27f1c5, type: 2}
+  - {fileID: 11400000, guid: 558209278cb8ae14cbfe779396b40f02, type: 2}
+  - {fileID: 11400000, guid: 6b76f62e9f1d70544a75faa33f73fe4d, type: 2}
+  - {fileID: 11400000, guid: 02641958c67a39544ac554f9b517777c, type: 2}

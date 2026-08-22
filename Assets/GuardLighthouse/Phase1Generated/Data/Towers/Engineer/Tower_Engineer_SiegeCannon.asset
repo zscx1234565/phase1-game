@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1d0a099c80d66745b94256adb8fb4a3, type: 3}
+  m_Name: Tower_Engineer_SiegeCannon
+  m_EditorClassIdentifier: 
+  towerId: engineer_siege_cannon
+  displayName: "\u653B\u57CE\u91CD\u70AE"
+  description: "\u91CD\u578B\u9AD8\u4F24\u5BB3\u7206\u7834\u70AE\u8FDB\u5316\u5F62\u6001"
+  stage: 1
+  lineageRoot: {fileID: 11400000, guid: bc8722242bc12a84da8d0e91c947b169, type: 2}
+  towerPrefab: {fileID: 9077278286981117031, guid: cf3cbd4959199a6479cfced015fda930, type: 3}
+  startingLevel: 3
+  maxDirectUpgradeLevel: 3
+  tags: 0100000003000000
+  buildCost: 0
+  upgradeCost: 0
+  evolutionCost: 110
+  sellRefundRate: 0.7
+  baseDamage: 10
+  baseAttackInterval: 1.5
+  damageIncreasePerLevel: 0
+  attackIntervalDecreasePerLevel: 0
+  minimumAttackInterval: 0.35
+  evolutionPool: []
+  evolutionRequirements:
+  - kind: 0
+    requiredTower: {fileID: 11400000, guid: 3b83840f6cd8c0244af56dd32e35690c, type: 2}
+    requiredLevel: 2
+    requiredCount: 1
+    requiredTag: 3
+    description: "\u62E5\u6709 II \u7EA7\u8FDE\u5F29\u673A"

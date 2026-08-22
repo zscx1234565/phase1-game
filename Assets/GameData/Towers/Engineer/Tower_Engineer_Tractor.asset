@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1372494b630f086429dc468f505fd198, type: 3}
+  m_Name: Tower_Engineer_Tractor
+  m_EditorClassIdentifier: 
+  towerId: engineer_tractor
+  towerName: "\u7275\u5F15\u5854"
+  description: "\u7528\u4E8E\u5E72\u6270\u548C\u63A7\u5236\u654C\u4EBA\u7684\u57FA\u7840\u5DE5\u7A0B\u5854\u3002"
+  towerPrefab: {fileID: 6336394650313005549, guid: 010db40e92b565e429eb696a519f38f9, type: 3}
+  lineageRoot: {fileID: 0}
+  startingLevel: 1
+  maxDirectUpgradeLevel: 2
+  placementRadius: 0.45
+  cost: 50
+  upgradeCost: 30
+  sellRefundRate: 0.7
+  damageIncreasePerLevel: 1
+  attackIntervalDecreasePerLevel: 0.05
+  minAttackInterval: 0.2
+  tags: 0300000004000000
+  evolutionPool: []

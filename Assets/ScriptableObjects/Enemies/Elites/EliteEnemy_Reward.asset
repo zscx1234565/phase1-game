@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: EliteEnemy_Reward
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: "\u672A\u547D\u540D\u654C\u4EBA"
+  enemyType: 0
+  description: 
+  baseHealth: 10
+  baseMoveSpeed: 2
+  enemyColor: {r: 1, g: 0, b: 0, a: 1}
+  sizeMultiplier: 1
+  goldReward: 10
+  eliteGoldBonus: 0
+  hasSpecialReward: 0
+  specialRewardType: 0
+  specialRewardValue: 50
+  lifeDamage: 1
+  sanityDamage: 0
+  eliteHealthMultiplier: 2.5
+  eliteSpeedMultiplier: 1.2
+  showEliteIndicator: 1

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1d0a099c80d66745b94256adb8fb4a3, type: 3}
+  m_Name: Tower_Engineer_Ballista
+  m_EditorClassIdentifier: 
+  towerId: engineer_ballista
+  displayName: "\u8FDE\u5F29\u673A"
+  description: "\u5FEB\u901F\u5355\u4F53\u673A\u68B0\u5854"
+  stage: 0
+  lineageRoot: {fileID: 0}
+  towerPrefab: {fileID: 1275052769545219812, guid: 88895ec4716c31047bbf5db49e493296, type: 3}
+  startingLevel: 1
+  maxDirectUpgradeLevel: 2
+  tags: 0000000003000000
+  buildCost: 50
+  upgradeCost: 30
+  evolutionCost: 0
+  sellRefundRate: 0.7
+  baseDamage: 2
+  baseAttackInterval: 0.5
+  damageIncreasePerLevel: 1
+  attackIntervalDecreasePerLevel: 0.05
+  minimumAttackInterval: 0.2
+  evolutionPool: []
+  evolutionRequirements: []

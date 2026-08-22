@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c199d1d4e86a9c84582a95044b2bc0dc, type: 3}
+  m_Name: Wave_03
+  m_EditorClassIdentifier: 
+  waveName: "\u88C2\u9CC3\u5DE1\u6E38"
+  description: "\u7B2C\u4E00\u53EA\u7578\u53D8\u4F53\u6DF7\u5165\u654C\u6F6E\u3002"
+  normalEnemyCount: 10
+  baseMutantEnemyCount: 0
+  addSanityMutants: 1
+  spawnInterval: 0.9
+  enemySpeedMultiplier: 1
+  enemyHealthMultiplier: 1.15
+  goldRewardMultiplier: 1.1

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1d0a099c80d66745b94256adb8fb4a3, type: 3}
+  m_Name: Tower_Engineer_Bombard
+  m_EditorClassIdentifier: 
+  towerId: engineer_bombard
+  displayName: "\u7206\u7834\u70AE"
+  description: "\u6162\u901F\u8303\u56F4\u4F24\u5BB3\u70AE\u5854\uFF0CPhase 1 \u8FDB\u5316\u6D4B\u8BD5\u4E3B\u7EBF"
+  stage: 0
+  lineageRoot: {fileID: 0}
+  towerPrefab: {fileID: 9159798548808576518, guid: 7da046e652a8aa84ea412b41c3afeb92, type: 3}
+  startingLevel: 1
+  maxDirectUpgradeLevel: 2
+  tags: 0100000003000000
+  buildCost: 80
+  upgradeCost: 50
+  evolutionCost: 0
+  sellRefundRate: 0.7
+  baseDamage: 5
+  baseAttackInterval: 1.2
+  damageIncreasePerLevel: 2
+  attackIntervalDecreasePerLevel: 0.08
+  minimumAttackInterval: 0.35
+  evolutionPool:
+  - {fileID: 11400000, guid: 34b8bdc797fbedf4cbf6176a9f27f1c5, type: 2}
+  - {fileID: 11400000, guid: 558209278cb8ae14cbfe779396b40f02, type: 2}
+  - {fileID: 11400000, guid: 6b76f62e9f1d70544a75faa33f73fe4d, type: 2}
+  - {fileID: 11400000, guid: 02641958c67a39544ac554f9b517777c, type: 2}
+  evolutionRequirements: []

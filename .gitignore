@@ -1,0 +1,172 @@
+# ============================================================
+# Unity Generated Files
+# 《守望灯塔》 Unity Project
+# ============================================================
+
+
+# ----------------------------
+# Unity Cache / Generated
+# ----------------------------
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+
+Logs/
+UserSettings/
+
+MemoryCaptures/
+Recordings/
+
+*.stacktrace
+
+
+# ----------------------------
+# Unity Generated Packages
+# ----------------------------
+
+.vs/
+.idea/
+
+.vscode/*
+
+# 保留 VSCode 推荐配置
+!.vscode/settings.json
+!.vscode/extensions.json
+
+
+# ----------------------------
+# Unity Auto Generated
+# ----------------------------
+
+sysinfo.txt
+
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+
+# ----------------------------
+# Visual Studio / Rider
+# ----------------------------
+
+.vsconfig
+
+.idea/
+
+*.iml
+
+*.sln.DotSettings
+
+
+# ----------------------------
+# OS Files
+# ----------------------------
+
+.DS_Store
+Thumbs.db
+
+Desktop.ini
+
+
+# ----------------------------
+# Build Output
+# ----------------------------
+
+*.apk
+*.aab
+*.app
+*.exe
+*.zip
+*.rar
+
+Build/
+Builds/
+
+Release/
+
+
+# ----------------------------
+# Temporary Files
+# ----------------------------
+
+*.tmp
+*.temp
+*.bak
+
+~$*
+
+
+# ============================================================
+# Unity Assets Rules
+# ============================================================
+
+# 注意：
+# Assets/
+# Packages/
+# ProjectSettings/
+# 必须上传
+
+
+# 保留 Unity meta 文件
+!*.meta
+
+
+# ============================================================
+# Local Development / Secrets
+# ============================================================
+
+# 环境变量
+.env
+.env.*
+
+# API Key / Token
+*.key
+*.pem
+*.secret
+
+
+# Android signing
+*.keystore
+*.jks
+
+
+# ============================================================
+# AI / Tool Local Files
+# ============================================================
+
+# AI工具缓存
+.ai/
+.claude/
+.codex/
+
+# 本地日志
+*.log
+
+
+# ============================================================
+# Unity Asset Store Cache
+# ============================================================
+
+AssetStoreTools/
+
+
+# ============================================================
+# Optional:
+# Phase1Generated 当前不要忽略
+#
+# 原因：
+# 目前包含跨电脑恢复需要的生成场景、
+# Prefab、ScriptableObject 等资产。
+#
+# 等 Setup Wizard 完全稳定后，
+# 可以考虑取消上传。
+#
+# ============================================================

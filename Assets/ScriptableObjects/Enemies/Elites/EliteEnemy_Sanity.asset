@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: EliteEnemy_Sanity
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: "\u51C0\u5316\u7CBE\u82F1"
+  enemyType: 2
+  description: "\u51FB\u6740\u540E\u6062\u590D\u7406\u667A\u503C"
+  baseHealth: 22
+  baseMoveSpeed: 2.8
+  enemyColor: {r: 0.8, g: 0.5, b: 1, a: 1}
+  sizeMultiplier: 1
+  goldReward: 15
+  eliteGoldBonus: 8
+  hasSpecialReward: 1
+  specialRewardType: 2
+  specialRewardValue: 15
+  lifeDamage: 1
+  sanityDamage: 0
+  eliteHealthMultiplier: 2.6
+  eliteSpeedMultiplier: 1.3
+  showEliteIndicator: 1

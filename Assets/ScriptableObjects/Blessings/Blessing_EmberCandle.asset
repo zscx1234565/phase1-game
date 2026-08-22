@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 233c49c44d9d8b642b2fc1faf6bf4277, type: 3}
+  m_Name: Blessing_EmberCandle
+  m_EditorClassIdentifier: 
+  blessingName: "\u4F59\u70EC\u70DB\u706B"
+  description: "\u57FA\u7840\u5854\u4F24\u5BB3\u63D0\u9AD8 20%\u3002\n\u82CD\u767D\u70DB\u706B\u5728\u9ED1\u6697\u4E2D\u8DF3\u52A8\uFF0C\u7167\u4EAE\u4E86\u4E0D\u8BE5\u88AB\u770B\u89C1\u7684\u8F6E\u5ED3\u3002"
+  blessingType: 0
+  value: 0.2
+  sanityCost: 0
+  hpCost: 0
